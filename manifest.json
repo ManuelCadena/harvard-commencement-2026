@@ -1,0 +1,9 @@
+{
+  "name": "Harvard Commencement 2026 — Full Tactical",
+  "short_name": "HC 2026 Tactical",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f1eb",
+  "theme_color": "#7a0019",
+  "description": "Dossier táctico de Harvard Commencement 2026"
+}

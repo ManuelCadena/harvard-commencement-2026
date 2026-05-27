@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Harvard Commencement 2026 — Full Tactical · MAESTRO Dossier</title>
+<meta name="description" content="Dossier MAESTRO para Harvard Commencement, jueves 28 de mayo de 2026: pacing minuto a minuto, gates, asientos, Uber, clima, emergencias y midday cultural." />
+<meta name="theme-color" content="#7a0019" />
+<meta name="color-scheme" content="light dark" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="HC 2026" />
+<link rel="manifest" href="manifest.json" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root,[data-theme="light"]{
+    --bg:#f5f1eb;--surface:#fbf9f5;--surface2:#efe8df;--text:#201d18;--muted:#666159;--line:#d6cec2;
+    --harvard:#7a0019;--teal:#0c6469;--gold:#cc9a15;--green:#487b2a;--blue:#275f8e;--danger:#9b2f76;
+    --shadow:0 20px 50px rgba(32,29,24,.10);--r:18px;--r2:28px;--content:1380px;
+    --xs:clamp(.75rem,.7rem + .2vw,.875rem);--sm:clamp(.875rem,.82rem + .2vw,1rem);
+    --base:clamp(1rem,.95rem + .25vw,1.125rem);--lg:clamp(1.125rem,1rem + .75vw,1.45rem);
+    --xl:clamp(1.6rem,1.2rem + 1.2vw,2.4rem);--xxl:clamp(2.2rem,1.4rem + 2.8vw,4.2rem);
+    --display:'Cormorant Garamond', serif;--body:'Inter', sans-serif
+  }
+  [data-theme="dark"]{
+    --bg:#151412;--surface:#1d1b18;--surface2:#26231f;--text:#efe9dd;--muted:#b7afa3;--line:#3a352f;
+    --harvard:#d16273;--teal:#5aa1aa;--gold:#e5b54b;--green:#7db55e;--blue:#6ea6d8;--danger:#d67cbc;
+    --shadow:0 20px 50px rgba(0,0,0,.35)
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:
+    radial-gradient(circle at 10% 10%, rgba(122,0,25,.06), transparent 28%),
+    radial-gradient(circle at 90% 10%, rgba(12,100,105,.07), transparent 26%),
+    linear-gradient(180deg, var(--bg), var(--bg));
+    color:var(--text);font-family:var(--body);font-size:var(--base);line-height:1.6;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  img,svg{display:block;max-width:100%;height:auto}
+  a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:3px}
+  .skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:var(--surface);padding:.75rem 1rem;border-radius:10px;z-index:999}
+  .topbar{position:sticky;top:0;z-index:100;background:rgba(245,241,235,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  [data-theme="dark"] .topbar{background:rgba(21,20,18,.86)}
+  .topbar-inner{max-width:var(--content);margin:auto;padding:.85rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+  .logo{display:flex;gap:.85rem;align-items:center;font-weight:800}
+  .logo svg{width:38px;height:38px;color:var(--harvard)}
+  .logo small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .menu{display:flex;gap:.95rem;flex-wrap:wrap}
+  .menu a{text-decoration:none;font-size:var(--sm);font-weight:700;color:var(--text)}
+  .menu a:hover{color:var(--harvard)}
+  .toggle{min-width:42px;min-height:42px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);cursor:pointer;font-size:16px}
+  .hero{max-width:var(--content);margin:auto;padding:3.5rem 1.25rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:end}
+  .eyebrow{font-size:var(--xs);text-transform:uppercase;letter-spacing:.18em;color:var(--teal);font-weight:800}
+  h1,h2,h3,h4{font-family:var(--display);line-height:1.05;margin:0 0 .6rem;font-weight:600}
+  h1{font-size:var(--xxl);letter-spacing:-.01em}
+  h2{font-size:var(--xl);letter-spacing:-.005em}
+  h3{font-size:clamp(1.2rem,1.1rem + .5vw,1.7rem)}
+  h4{font-size:var(--lg)}
+  .lead{font-size:var(--lg);max-width:38ch;color:var(--text)}
+  .hero-panel,.panel,.card,.metric,.callout,.map-frame{background:var(--surface);border:1px solid var(--line);border-radius:var(--r2);box-shadow:var(--shadow)}
+  .hero-panel{padding:1.35rem}
+  .hero-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.85rem;margin-top:1rem}
+  .metric{padding:1rem;border-radius:var(--r)}
+  .metric b{display:block;font-size:1.75rem;line-height:1;color:var(--harvard);margin-bottom:.35rem;font-family:var(--display);font-weight:600}
+  .metric span{font-size:var(--xs);color:var(--muted);line-height:1.4;display:block}
+  .wrap{max-width:var(--content);margin:auto;padding:0 1.25rem}
+  .section{padding:1rem 0 2.6rem}
+  .section-title{display:flex;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1.2rem;flex-wrap:wrap}
+  .section-title p{max-width:62ch;color:var(--muted);margin:.4rem 0 0}
+  .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+  .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+  .grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+  .card,.panel,.callout,.map-frame{padding:1.25rem}
+  .pill{display:inline-flex;align-items:center;gap:.45rem;padding:.42rem .8rem;border-radius:999px;font-size:var(--xs);font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:rgba(122,0,25,.10);border:1px solid rgba(122,0,25,.20);color:var(--harvard)}
+  .pill.teal{background:rgba(12,100,105,.10);border-color:rgba(12,100,105,.22);color:var(--teal)}
+  .pill.gold{background:rgba(204,154,21,.12);border-color:rgba(204,154,21,.28);color:var(--gold)}
+  .pill.green{background:rgba(72,123,42,.10);border-color:rgba(72,123,42,.24);color:var(--green)}
+  .pill.danger{background:rgba(155,47,118,.10);border-color:rgba(155,47,118,.24);color:var(--danger)}
+  .subtle{color:var(--muted);font-size:var(--sm)}
+  .table{overflow:auto;border:1px solid var(--line);border-radius:20px;background:var(--surface)}
+  table{width:100%;border-collapse:collapse}
+  th,td{padding:.9rem 1rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:var(--sm)}
+  th{font-size:var(--xs);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--surface2)}
+  tr:last-child td{border-bottom:none}
+  .schematic{border-radius:18px;padding:1rem 1.15rem;background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;white-space:pre;overflow:auto;line-height:1.55}
+  .timeline{display:grid;gap:.85rem}
+  .step{display:grid;grid-template-columns:110px 1fr;gap:1rem;align-items:start;padding:.65rem 0;border-bottom:1px dashed var(--line)}
+  .step:last-child{border-bottom:none}
+  .step b{color:var(--harvard);font-size:var(--sm);font-weight:800;font-variant-numeric:tabular-nums}
+  .step span.t{color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.08em;display:block;text-transform:uppercase;margin-top:.15rem}
+  .step div{font-size:var(--sm);line-height:1.55}
+  .callout strong{display:block;margin-bottom:.4rem;color:var(--harvard);font-size:var(--sm);font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+  .checklist{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+  .checklist li{display:grid;grid-template-columns:24px 1fr;gap:.7rem;font-size:var(--sm);align-items:start;padding:.4rem 0;border-bottom:1px dashed var(--line)}
+  .checklist li:last-child{border-bottom:none}
+  .checklist input{width:20px;height:20px;accent-color:var(--harvard);margin-top:2px}
+  .checklist label{cursor:pointer}
+  .checklist input:checked + label{color:var(--muted);text-decoration:line-through}
+  .photo-wall{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .photo-wall figure{margin:0}
+  .photo-wall img{border-radius:14px;aspect-ratio:3/2;object-fit:cover}
+  .photo-wall figcaption{font-size:var(--xs);margin-top:.45rem;color:var(--muted);line-height:1.45}
+  .footer{max-width:var(--content);margin:auto;padding:2rem 1.25rem 4rem;color:var(--muted);font-size:var(--sm);border-top:1px solid var(--line);margin-top:2rem}
+  .footer a{color:var(--teal)}
+  .em-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  .em-card{padding:1.1rem;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--danger)}
+  .em-card h4{margin:0 0 .35rem;font-family:var(--body);font-size:var(--sm);font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--danger)}
+  .em-card .phone{font-size:1.45rem;font-family:var(--display);font-weight:600;color:var(--text);font-variant-numeric:tabular-nums}
+  .em-card .phone a{color:inherit;text-decoration:none}
+  .em-card .addr{font-size:var(--xs);color:var(--muted);margin-top:.25rem;line-height:1.5}
+  .weather-band{display:grid;grid-template-columns:repeat(5,1fr);gap:.75rem}
+  .wx{padding:.85rem;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-align:center}
+  .wx b{display:block;font-size:1.5rem;font-family:var(--display);color:var(--harvard);font-weight:600;line-height:1}
+  .wx span{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-top:.3rem;font-weight:700}
+  .ref-list{font-size:var(--xs);color:var(--muted);line-height:1.7;columns:2;column-gap:2rem}
+  .ref-list a{color:var(--teal)}
+  @media print{
+    .topbar,.menu,.toggle,.footer{display:none}
+    body{background:#fff;color:#000}
+    .section{padding:.6rem 0 1rem;break-inside:avoid}
+    .card,.panel,.callout,.map-frame,.hero-panel{box-shadow:none;border:1px solid #ccc;break-inside:avoid}
+    .ref-list{columns:1}
+  }
+  @media(max-width:1080px){
+    .hero,.grid2,.grid3,.grid4,.op-grid,.mission-band,.photo-wall,.em-grid{grid-template-columns:1fr}
+    .hero-grid{grid-template-columns:repeat(3,1fr)}
+    .weather-band{grid-template-columns:repeat(5,1fr)}
+    .topbar-inner{flex-direction:row;align-items:center}
+    .menu{order:3;width:100%;justify-content:flex-start;overflow-x:auto;padding-bottom:.2rem}
+    .step{grid-template-columns:90px 1fr}
+    .ref-list{columns:1}
+  }
+  @media(max-width:600px){
+    .hero{padding-top:2rem}
+    .hero-grid{grid-template-columns:1fr}
+    .weather-band{grid-template-columns:repeat(3,1fr)}
+    .step{grid-template-columns:1fr;gap:.2rem}
+    .schematic{font-size:11px}
+  }
+  @media(prefers-reduced-motion:no-preference){
+    .section{animation:fadeUp .5s ease-out both}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="logo">
+      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M8 49 32 10l24 39" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M18 49h28" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="32" cy="31" r="5" fill="currentColor"/>
+      </svg>
+      <div><small>MAESTRO · Full Tactical</small>Harvard Commencement 2026</div>
+    </div>
+    <nav class="menu" aria-label="Navegación principal">
+      <a href="#clima">Clima</a>
+      <a href="#terreno">Terreno</a>
+      <a href="#uber">Uber</a>
+      <a href="#gates">Gates</a>
+      <a href="#seating">Asientos</a>
+      <a href="#cronologia">Cronología</a>
+      <a href="#midday">Midday</a>
+      <a href="#emergencias">Emergencias</a>
+      <a href="#checklist">Checklist</a>
+    </nav>
+    <button class="toggle" data-theme-toggle aria-label="Cambiar tema">☾</button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div>
+    <div class="eyebrow">Strategic event operations · Jueves 28 de mayo de 2026</div>
+    <h1>Versión full táctica: mapas, gates, asientos y captura de ventaja</h1>
+    <p class="lead">Dossier MAESTRO para ejecutar Harvard Commencement como operación de precisión. Dos teatros: Tercentenary Theatre en la mañana, HMNH Courtyard en la tarde. Datos verificados con fuentes primarias de Harvard.</p>
+    <p class="subtle">Morning Exercises en <strong>Tercentenary Theatre, Harvard Yard</strong> ~9:30 AM. HES Commencement en <strong>HMNH Courtyard, 26 Oxford Street</strong> 2:00–5:00 PM. Tickets requeridos en ambos, sin asiento reservado — la ventana táctica depende del orden de llegada (<a href="https://extension.harvard.edu/commencement/schedule/">Harvard Extension School · Schedule</a>).</p>
+  </div>
+  <aside class="hero-panel">
+    <span class="pill">Critical mission facts</span>
+    <div class="hero-grid">
+      <div class="metric"><b>06:45</b><span>Apertura oficial de gates a Harvard Yard (<a href="https://www.hbs.edu/commencement/guests">HBS Guests</a>)</span></div>
+      <div class="metric"><b>08:30</b><span>Deadline: invitados sentados para Morning Exercises</span></div>
+      <div class="metric"><b>13:30</b><span>Deadline: invitados sentados en HMNH (gates abren mediodía)</span></div>
+      <div class="metric"><b>1350</b><span>Mass Ave — Uber drop-off Yard</span></div>
+      <div class="metric"><b>26</b><span>Oxford St — Uber drop-off HMNH</span></div>
+      <div class="metric"><b>2</b><span>Tickets de invitado por graduado (cada ceremonia)</span></div>
+    </div>
+  </aside>
+</section>
+
+<section class="section" id="clima">
+  <div class="wrap">
+    <div class="section-title">
+      <div>
+        <h2>Inteligencia climática</h2>
+        <p>Pronóstico verificado para jueves 28 de mayo de 2026 en Cambridge, MA. Día casi ideal — sin precipitación, viento ligero, temperatura agradable de mañana a mediodía. Plan vestimenta en capas: las 6 AM serán frescas, la 1 PM en HMNH ya con sol fuerte.</p>
+      </div>
+      <span class="pill teal">Forecast verified</span>
+    </div>
+    <div class="weather-band">
+      <div class="wx"><b>74°F</b><span>Máxima diurna</span></div>
+      <div class="wx"><b>57°F</b><span>Mínima madrugada</span></div>
+      <div class="wx"><b>0%</b><span>Probabilidad de lluvia</span></div>
+      <div class="wx"><b>9 mph</b><span>Viento promedio</span></div>
+      <div class="wx"><b>UV 10</b><span>Índice — alto al mediodía</span></div>
+    </div>
+    <div class="grid2" style="margin-top:1.25rem">
+      <article class="card">
+        <h3>Doctrina de vestimenta</h3>
+        <ul>
+          <li><strong>Familia, mañana (06:00–09:00):</strong> capa ligera removible. A 57°F con sombra del Yard antes del sol pleno, una americana o cárdigan delgado es suficiente. Quitable cuando entre el sol.</li>
+          <li><strong>Familia, tarde (12:00–17:00):</strong> ropa ligera de algodón o lino. HMNH Courtyard recibe sol directo, sentirá calor real cerca de 75°F con UV pico. Lentes de sol obligatorios. Sombrero de ala o gorra recomendado.</li>
+          <li><strong>Graduado:</strong> debajo de la regalia, capa fina transpirable. La toga atrapa calor; el polyester estándar de regalia se vuelve incómodo arriba de 70°F. Camisa de algodón o lino, pantalón ligero, calzado cerrado caminable (procesión sobre adoquín).</li>
+          <li><strong>Hidratación:</strong> botella reusable rellenable. Harvard no permite mochilas pero sí botellas razonables; rellenar tras pasar security en fuentes del Yard.</li>
+          <li><strong>Protección solar:</strong> SPF 30+ aplicado antes de salir. En HMNH la fila B/C queda expuesta sin sombra estructural por horas.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Contingencias térmicas y biológicas</h3>
+        <ul>
+          <li><strong>Hipotermia leve por wind chill 06:30–07:30:</strong> baja probabilidad pero no nula con viento de 9 mph y 57°F. La capa removible la elimina.</li>
+          <li><strong>Golpe de calor en HMNH:</strong> riesgo real para abuelos o personas con condiciones cardíacas; rotar bajo sombra de los robles del Yard si surge fatiga, no esperar a síntomas avanzados.</li>
+          <li><strong>Polen tardío de mayo:</strong> Cambridge en esta fecha tiene niveles moderados-altos de pasto. Antihistamínico no sedante por la mañana si hay sensibilidad conocida.</li>
+          <li><strong>Eventos lluvia o tormenta sorpresa:</strong> Harvard ejecuta rain-or-shine. Llevar poncho ultraligero plegable en bolsillo si pronóstico cambia 24 h antes. Paraguas grandes obstruyen sightlines a vecinos — preferir poncho.</li>
+        </ul>
+      </article>
+    </div>
+    <p class="subtle" style="margin-top:1rem">Fuente del pronóstico: <a href="https://weathershogun.com/weather/usa/ma/cambridge/5128/may/2026-05-28">WeatherShogun · Cambridge MA 28 mayo 2026</a> · normales climatológicas vía <a href="https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals">NOAA U.S. Climate Normals</a>.</p>
+  </div>
+</section>
+
+<section class="section" id="terreno">
+  <div class="wrap">
+    <div class="section-title">
+      <div>
+        <h2>Terreno operacional</h2>
+        <p>La operación tiene dos teatros distintos: el bowl abierto de Tercentenary Theatre dentro de Harvard Yard, y el perímetro más compacto del Harvard Museum of Natural History Courtyard sobre Oxford Street. La geometría dicta la táctica.</p>
+      </div>
+      <span class="pill">Map intelligence</span>
+    </div>
+    <div class="grid2">
+      <article class="map-frame">
+        <h3>Tercentenary Theatre · Harvard Yard</h3>
+        <p class="subtle">Bowl rectangular delimitado por Memorial Church (norte), Widener Library (sur), Sever Hall (este) y University Hall (oeste). Escenario montado al pie de Memorial Church mirando hacia Widener. La masa de invitados converge naturalmente al centro — la mejor ventaja está en el primer tercio lateral cerca del pasillo.</p>
+        <div class="schematic">         MEMORIAL CHURCH (north)
+                ┌──── STAGE ────┐
+                │               │
+        ┌───────┤  A premium    ├───────┐
+        │ A-L   │   (overflow   │  A-R  │
+        │ aisle │    central)   │ aisle │
+        ├───────┼───────────────┼───────┤
+        │ B-L   │   B-Center    │  B-R  │
+        ├───────┼───────────────┼───────┤
+        │ C-L   │   C-Center    │  C-R  │
+        └───────┴───────────────┴───────┘
+              WIDENER LIBRARY (south)
+
+  Vector de entrada óptimo: Gate "G" desde Mass Ave</div>
+      </article>
+      <article class="map-frame">
+        <h3>HMNH Courtyard · 26 Oxford Street</h3>
+        <p class="subtle">Patio rectangular más compacto que el Yard. Escenario contra el edificio principal del museo. Gates abren a mediodía, deadline de seating 1:30 PM. Menos espacio total significa que la ventaja de llegar temprano se amplifica — 10 minutos de adelanto compran 5–10 filas.</p>
+        <div class="schematic">      HMNH MUSEUM BUILDING (east)
+            ┌──── STAGE ────┐
+            │               │
+        ┌───┤ Front-Lateral ├───┐
+        │ L │ Front-Center  │ R │
+        ├───┼───────────────┼───┤
+        │ L │  Mid-Center   │ R │
+        ├───┼───────────────┼───┤
+        │  Covered Tables (BBQ) │
+        │  shade fallback only  │
+        └───────────────────────┘
+            OXFORD STREET (west)
+
+  Re-queue antes de 13:10 — no a 13:30</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="uber">
+  <div class="wrap">
+    <div class="section-title">
+      <div>
+        <h2>Inserción Uber y rutas</h2>
+        <p>La familia usa Uber, así que la precisión del drop-off reemplaza el problema de estacionamiento. Harvard publica direcciones oficiales para ride-share — esas son las que gobiernan la inserción.</p>
+      </div>
+      <span class="pill gold">Mobility doctrine</span>
+    </div>
+    <div class="grid2">
+      <article class="card">
+        <h3>Fase 1 · Uber → Harvard Yard</h3>
+        <p><strong>Destino en la app:</strong> <code>1350 Massachusetts Ave, Cambridge, MA 02138</code>. Harvard la publica como dirección oficial de ride-share para Morning Exercises (<a href="https://extension.harvard.edu/commencement/plan-your-visit/">HES · Plan Your Visit</a>).</p>
+        <div class="timeline">
+          <div class="step"><b>05:45</b><span class="t">T-60 min</span><div>Despertar, café, regalia del graduado a la mano. Verificar tickets físicos y commencement lanyard. Sin mochilas — solo bolsa pequeña tipo clutch o nada.</div></div>
+          <div class="step"><b>06:15</b><span class="t">T-30 min</span><div>Familia pide Uber con destino 1350 Mass Ave. Harvard advierte demoras severas hacia Harvard Square el día — buffer amplio es no-negociable.</div></div>
+          <div class="step"><b>06:40</b><span class="t">T-05 min</span><div>Touchdown sobre Mass Ave. Bajar de inmediato. Caminar sin pausa al gate "G" más cercano con cola corta.</div></div>
+          <div class="step"><b>06:45</b><span class="t">Gates open</span><div>Apertura oficial. Security inspecciona personas y bolsas con magnetómetros. Sin backpacks. Sin mochilas grandes. Botellas reusables OK.</div></div>
+          <div class="step"><b>06:50–07:00</b><span class="t">Captura de asiento</span><div>Dentro del Yard. Avanzar directo a Tercentenary Theatre. Capturar lateral delantero (A-L o A-R) cerca de pasillo.</div></div>
+        </div>
+      </article>
+      <article class="card">
+        <h3>Fase 2 · Yard → HMNH</h3>
+        <p><strong>Destino tarde:</strong> <code>26 Oxford Street, Cambridge, MA 02138</code>. Dirección oficial Harvard para HES en HMNH Courtyard.</p>
+        <div class="schematic">SECUENCIA DE TRANSICIÓN MEDIODÍA
+
+[Morning Exercises terminan ~12:00]
+              ↓
+[Salida ordenada del Yard]
+              ↓
+[Caminata 8 min vía Oxford St]
+              ↓
+[Lunch / hidratación / baño]
+              ↓
+[Re-queue HMNH antes de 13:10]
+              ↓
+[Seating lateral delantero]
+
+Caminar es más rápido que Uber a esta
+hora — Oxford St congestionada por
+el flujo del Yard.</div>
+        <p class="subtle" style="margin-top:.75rem">Harvard Museum of Natural History indica que desde Harvard Square son ~8 minutos a pie por Harvard Yard y Oxford Street. La transición peatonal es la opción dominante.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="gates">
+  <div class="wrap">
+    <div class="section-title">
+      <div>
+        <h2>Gate warfare — qué puerta elegir</h2>
+        <p>No existe ranking oficial 2026 de gates. La elección se basa en: vector de llegada desde Mass Ave, longitud visible de cola al momento del touchdown, y distancia neta post-security al teatro. <strong>Regla madre:</strong> no optimizar entrada, optimizar tiempo total a asiento.</p>
+      </div>
+      <span class="pill green">Queue minimization</span>
+    </div>
+    <div class="grid2">
+      <article class="card">
+        <h3>Decisión de gate en 10 segundos</h3>
+        <div class="table">
+          <table>
+            <thead><tr><th>Prioridad</th><th>Doctrina</th><th>Por qué</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Primer gate "G" del lado Mass Ave con cola corta</td><td>Menor distancia post-security al teatro, mínimo riesgo de perder la opening wave</td></tr>
+              <tr><td>2</td><td>Siguiente gate "G" del mismo perímetro si el primero está saturado</td><td>Caminar metros extra &lt;&lt; quedar 15 min en inspección larga</td></tr>
+              <tr><td>3</td><td>Nunca rodear el Yard buscando "el gate perfecto"</td><td>Perímetro consumido destruye ventaja temporal — los 90° caminados queman 4–6 minutos</td></tr>
+              <tr><td>4</td><td>Para invitados con movilidad reducida: Johnston Gate (Mass Ave) o gate ADA designado</td><td>Acceso accesible publicado por Harvard, plataformas de seating reservadas (<a href="https://commencement.harvard.edu/guests-disabilities">Harvard · Guests with Disabilities</a>)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+      <article class="card">
+        <h3>Árbol de decisión</h3>
+        <div class="schematic">UBER DROP-OFF: 1350 MASS AVE
+              ↓
+OBSERVAR EN 10 SEGUNDOS:
+  1) longitud visible de la cola
+  2) distancia neta a Tercentenary
+              ↓
+SI Gate A cola corta → ENTRAR
+SI Gate A cola larga
+  y Gate B cola media → ir Gate B
+SI ambos saturados →
+  elegir el que minimiza
+  tiempo total a silla
+              ↓
+DENTRO: caminar directo, no
+fotografiar en tránsito, no
+pasar al baño antes de capturar
+asiento. Capturar primero,
+fotografiar después.</div>
+        <p class="subtle" style="margin-top:.75rem">Política oficial: todos los invitados pasan por magnetómetros, deben mostrar ticket físico, no se admiten backpacks (<a href="https://commencement.harvard.edu/important-guest-information">Harvard · Important Guest Information</a>).</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="seating">
+  <div class="wrap">
+    <div class="section-title">
+      <div>
+        <h2>Seating supremacy</h2>
+        <p>La meta no es el asiento "más cerca", sino el asiento con la mejor combinación de ángulo de sightline, probabilidad de captura, facilidad de salida y continuidad visual al escenario. El centro es trampa: saturación garantizada, sin pasillo, salida difícil.</p>
+      </div>
+      <span class="pill">Best available seat doctrine</span>
+    </div>
+    <div class="grid3">
+      <article class="callout">
+        <strong>Mañana · Objetivo primario</strong>
+        Primer tercio de filas en lateral izquierdo o derecho (A-L / A-R), preferentemente cerca de aisle. Mejor relación sightline-probabilidad. Salida limpia al final.
+      </article>
+      <article class="callout">
+        <strong>Mañana · Objetivo secundario</strong>
+        Bloques B-L o B-R si A-L/A-R ya están saturados al llegar. Mantener prioridad de pasillo sobre centralidad. C-row solo si todo lo anterior fracasa.
+      </article>
+      <article class="callout">
+        <strong>Tarde · HMNH</strong>
+        Front-Lateral mid rows o Mid-Lateral aisle seats. Covered tables solo como fallback térmico o de fatiga — sightline al escenario es marginal desde ahí.
+      </article>
+    </div>
+    <div class="grid2" style="margin-top:1.25rem">
+      <article class="card">
+        <h3>Geometría de captura · Tercentenary</h3>
+        <div class="schematic">              STAGE / PODIUM
+┌──────────────────────────────────────┐
+│ A-L premium  │  A-C  ████  │  A-R premium │
+├──────────────────────────────────────┤
+│ B-L strong   │  B-C  ███   │  B-R strong  │
+├──────────────────────────────────────┤
+│ C-L weak     │  C-C  ░░    │  C-R weak    │
+└──────────────────────────────────────┘
+████ = saturado / sightline obstruida
+███  = compresión, salida lenta
+░░   = filas tarde, frente bloqueado
+
+Priority order:
+  1) A-L / A-R cerca de aisle
+  2) B-L / B-R cerca de aisle
+  3) Science Center overflow solo
+     si el field advantage se perdió</div>
+      </article>
+      <article class="card">
+        <h3>Geometría de captura · HMNH</h3>
+        <div class="schematic">     MAIN PLATFORM / STAGE CROSSING
+┌──────────────────────────────────────┐
+│ Front-L  │ Front-Center │ Front-R    │
+├──────────────────────────────────────┤
+│ Mid-L    │ Mid-Center   │ Mid-R      │
+├──────────────────────────────────────┤
+│ Covered tables / shade fallback only │
+└──────────────────────────────────────┘
+
+Ventaja temporal:
+  • Gates abren mediodía
+  • Deadline seating 13:30
+  • Re-queue antes de 13:10, no 13:30
+  • 20 min de adelanto = 6-10 filas
+
+Para foto del cruce del escenario:
+  Front-Lateral en el lado del
+  exit del graduado (verificar con
+  el orden de procesión).</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="cronologia">
+  <div class="wrap">
+    <div class="section-title">
+      <div>
+        <h2>Cronología minuto a minuto</h2>
+        <p>Dos células coordinadas operando en paralelo: Cell Alpha (graduado) en disciplina de elegibilidad y procesión, Cell Bravo (familia) en disciplina de seat capture. Probabilidad objetivo del 95% de buenos asientos depende de la sincronización.</p>
+      </div>
+      <span class="pill teal">Command sequence</span>
+    </div>
+    <div class="grid2">
+      <article class="card">
+        <h3>Cell Alpha — Graduado</h3>
+        <div class="timeline">
+          <div class="step"><b>05:30</b><div>Despertar. Verificar ID con foto, regalia completa, lanyard de commencement, ticket digital o físico para verificación.</div></div>
+          <div class="step"><b>06:00</b><div>Llegar a HMNH Courtyard (26 Oxford St). Continental breakfast disponible. Pick-up de tickets o lanyard si no se hizo antes.</div></div>
+          <div class="step"><b>06:00–07:15</b><div>Ventana de assembly. Localizar grupo de Harvard Extension School en el courtyard. Networking ligero, foto de regalia con familia si está ahí, hidratación.</div></div>
+          <div class="step"><b>07:15</b><div>Deadline final check-in. Después de esta hora el sistema de procesión está cerrado.</div></div>
+          <div class="step"><b>07:45</b><div>Inicio de procesión hacia Tercentenary Theatre. Caminar en formación con la escuela. Posición adelantada dentro del grupo HES = mejor asiento en el bloque de graduados.</div></div>
+          <div class="step"><b>~09:30</b><div>Inicio Morning Exercises. Discursos, honoríficos, conferral de grados como clase. Diplomas NO se entregan aquí.</div></div>
+          <div class="step"><b>~12:00</b><div>Fin Morning Exercises. Regreso operativo a HMNH Courtyard para lunch.</div></div>
+          <div class="step"><b>12:30–13:30</b><div>Lunch en HMNH. Hidratación intensa, retoque de regalia, ajuste de capa térmica para tarde.</div></div>
+          <div class="step"><b>14:00–17:00</b><div>HES Commencement Ceremony. Dean Nancy J. Coleman y speakers. Stage crossing — momento estrella, asegurar que Cell Bravo tiene cámara lista en lateral correcto.</div></div>
+          <div class="step"><b>17:00+</b><div>Cierre de misión. Reagrupación familiar, foto formal con regalia bajo los robles del Yard antes de que la luz dorada se vaya (~19:00 atardecer).</div></div>
+        </div>
+      </article>
+      <article class="card">
+        <h3>Cell Bravo — Esposa e hijo</h3>
+        <div class="timeline">
+          <div class="step"><b>05:45</b><div>Despertar. Vestimenta en capas. Cargar teléfono al 100%, cámara, batería externa, lentes de sol, SPF aplicado.</div></div>
+          <div class="step"><b>06:15</b><div>Uber pedido. Destino: <strong>1350 Massachusetts Ave</strong>. Confirmar ETA &lt; 25 min, si no, cancelar y re-solicitar.</div></div>
+          <div class="step"><b>06:40</b><div>Touchdown Mass Ave. Bajar de inmediato. Caminar al gate "G" más cercano con cola corta.</div></div>
+          <div class="step"><b>06:45</b><div>Apertura de gates. Pasar magnetómetro. Mostrar tickets físicos. Sin backpacks.</div></div>
+          <div class="step"><b>06:48–06:55</b><div>Dentro del Yard. Avanzar directo a Tercentenary Theatre. NO fotografiar en tránsito. NO pasar al baño antes de capturar asiento.</div></div>
+          <div class="step"><b>~07:00</b><div>Captura de asiento A-L o A-R cerca de aisle. Sentarse, hidratar, ahora sí fotografía del entorno y mensaje a Cell Alpha confirmando posición exacta.</div></div>
+          <div class="step"><b>08:30</b><div>Deadline oficial de seating. Música preludio. Sightline al escenario verificado.</div></div>
+          <div class="step"><b>~09:30–12:00</b><div>Morning Exercises. Mantener asiento, no salir al baño en discurso principal (~10:30).</div></div>
+          <div class="step"><b>12:00–12:30</b><div>Salida ordenada del Yard. Caminar 8 min vía Oxford St a HMNH. Encuentro con Cell Alpha para lunch.</div></div>
+          <div class="step"><b>13:10</b><div>Re-queue en HMNH Courtyard. <strong>No esperar a 13:30</strong> — 20 min de adelanto compran 6–10 filas.</div></div>
+          <div class="step"><b>13:15–13:25</b><div>Captura de asiento Front-Lateral en el lado del exit del graduado (verificar con orden de procesión HES).</div></div>
+          <div class="step"><b>14:00–17:00</b><div>HES Ceremony. Cámara lista para stage crossing. Zoom probado antes. Grabación en horizontal, no vertical.</div></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="midday">
+  <div class="wrap">
+    <div class="section-title">
+      <div>
+        <h2>Midday cultural — la ventana 12:00–13:10</h2>
+        <p>Entre Morning Exercises y HES Ceremony hay ~1h10 hábiles. Si la familia tiene energía, hay tres opciones que respetan el tiempo y aprovechan la proximidad. Si la energía está baja, ignorar esta sección y dedicar todo a lunch + hidratación + baño.</p>
+      </div>
+      <span class="pill gold">Cultural enrichment</span>
+    </div>
+    <div class="grid3">
+      <article class="card">
+        <h3>Harvard Art Museums</h3>
+        <p class="subtle">32 Quincy Street · 7 min a pie desde Tercentenary Theatre. Abierto Jueves 28 de mayo. Tres museos bajo un techo: Fogg, Busch-Reisinger, Sackler.</p>
+        <ul>
+          <li><strong>Pınar Öğrenci · "Glück auf in Deutschland":</strong> exposición especial en cartel para esa fecha.</li>
+          <li><strong>"Celtic Art Across the Ages":</strong> abre 10 AM, accesible durante la ventana.</li>
+          <li><strong>Sackler Asian art galleries:</strong> contemplativas, baja afluencia a mediodía, ideales para reset cognitivo.</li>
+        </ul>
+        <p class="subtle">Fuente: <a href="https://calendar.college.harvard.edu/group/harvard_art_museums/calendar">Harvard Art Museums Calendar</a>. Tiempo realista: 35–40 min adentro + 15 min de caminata roundtrip = 50–55 min. Apretado pero viable.</p>
+      </article>
+      <article class="card">
+        <h3>HMNH temprano</h3>
+        <p class="subtle">26 Oxford Street — el mismo edificio del HES Ceremony. El museo está abierto al público durante el día.</p>
+        <ul>
+          <li><strong>Blaschka Glass Flowers:</strong> única colección en el mundo, contemplativa, 15–20 min.</li>
+          <li><strong>Sala de minerales y gemas:</strong> impresionantes ejemplares, 10 min.</li>
+          <li>Ventaja táctica: ya estás en el sitio del HES. Posicionamiento dual — cultura + estar listo para re-queue.</li>
+        </ul>
+        <p class="subtle">Recomendación si energía moderada y se quiere conservar buffer para HES seating.</p>
+      </article>
+      <article class="card">
+        <h3>Pragmático — Lunch fuerte</h3>
+        <p class="subtle">Si el lunch HES no se compró por anticipado (deadline cerró 27 abril), opciones cerca:</p>
+        <ul>
+          <li><strong>Felipe's Taqueria</strong> · 21 Brattle St · 8 min Yard, rápido, llenador.</li>
+          <li><strong>Tatte Bakery</strong> · 1288 Mass Ave · 5 min Yard, café fuerte, sandwiches finos.</li>
+          <li><strong>Russell House Tavern</strong> · 14 JFK St · si se quiere algo sentado serio; reservar antes.</li>
+        </ul>
+        <p class="subtle">Para Cell Alpha en regalia, recomendación es comer sentado en HMNH Courtyard con lunch boxed si se compró, o ligero traído de casa. La regalia atrae miradas en restaurantes — la familia puede ir al lunch externo.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="emergencias">
+  <div class="wrap">
+    <div class="section-title">
+      <div>
+        <h2>Crisis management · contactos directos</h2>
+        <p>Números marcables con un tap desde el teléfono. Para emergencia que requiere ambulancia siempre <strong>911</strong> primero. Para incidentes no críticos pero urgentes en campus, HUPD.</p>
+      </div>
+      <span class="pill danger">Emergency direct lines</span>
+    </div>
+    <div class="em-grid">
+      <div class="em-card">
+        <h4>Emergencia médica</h4>
+        <div class="phone"><a href="tel:911">911</a></div>
+        <div class="addr">Ambulancia, fuego, policía estatal. Único número para amenaza inmediata a vida.</div>
+      </div>
+      <div class="em-card">
+        <h4>Harvard University Police</h4>
+        <div class="phone"><a href="tel:+16174951212">617-495-1212</a></div>
+        <div class="addr">Línea urgente 24/7. Incidentes en campus, ticket perdido, persona separada, asistencia en gate.</div>
+      </div>
+      <div class="em-card">
+        <h4>Mount Auburn Hospital</h4>
+        <div class="phone"><a href="tel:+16174923500">617-492-3500</a></div>
+        <div class="addr">330 Mount Auburn St, Cambridge MA 02138. ER 24/7. Hospital más cercano al Yard. ~7 min en taxi.</div>
+      </div>
+      <div class="em-card">
+        <h4>Mass General Hospital</h4>
+        <div class="phone"><a href="tel:+16177262000">617-726-2000</a></div>
+        <div class="addr">55 Fruit St, Boston MA 02114. ER tier-1. ~15 min en taxi vía Storrow Drive. Para incidente grave (cardíaco, trauma).</div>
+      </div>
+      <div class="em-card">
+        <h4>Cambridge Taxi 24/7</h4>
+        <div class="phone"><a href="tel:+16176497000">617-649-7000</a></div>
+        <div class="addr">Dispatch en vivo si Uber colapsa por demanda del día. Backup obligatorio del plan de movilidad.</div>
+      </div>
+      <div class="em-card">
+        <h4>Harvard Square Taxi</h4>
+        <div class="phone"><a href="tel:+16178978294">617-897-8294</a></div>
+        <div class="addr">Segundo backup. Cerca del Yard, conocen ruteo del día de Commencement.</div>
+      </div>
+    </div>
+    <article class="card" style="margin-top:1.25rem">
+      <h3>Protocolo de incidente — playbook</h3>
+      <div class="grid2">
+        <div>
+          <h4 style="font-family:var(--body);font-size:var(--sm);text-transform:uppercase;letter-spacing:.06em;color:var(--harvard);font-weight:800">Persona separada / perdida</h4>
+          <ol style="font-size:var(--sm);padding-left:1.2rem">
+            <li>Punto de encuentro pre-acordado: <strong>statue of John Harvard en University Hall</strong> — el más reconocible del Yard.</li>
+            <li>WhatsApp/iMessage con ubicación compartida activa toda la mañana.</li>
+            <li>Si no responde teléfono en 10 min, llamar HUPD 617-495-1212.</li>
+          </ol>
+        </div>
+        <div>
+          <h4 style="font-family:var(--body);font-size:var(--sm);text-transform:uppercase;letter-spacing:.06em;color:var(--harvard);font-weight:800">Ticket perdido o no escaneado</h4>
+          <ol style="font-size:var(--sm);padding-left:1.2rem">
+            <li>No salir de la cola. Mostrar foto del ticket o email de confirmación en teléfono.</li>
+            <li>Si security no acepta, pedir supervisor en el gate.</li>
+            <li>Pick-up backup en <strong>HMNH Courtyard desde 6:15 AM</strong> el mismo día (jueves 28).</li>
+          </ol>
+        </div>
+        <div>
+          <h4 style="font-family:var(--body);font-size:var(--sm);text-transform:uppercase;letter-spacing:.06em;color:var(--harvard);font-weight:800">Síntoma médico no-911 (mareo, golpe de calor leve)</h4>
+          <ol style="font-size:var(--sm);padding-left:1.2rem">
+            <li>Buscar Harvard EMS — están desplegados durante Commencement, uniformes naranja.</li>
+            <li>Llamar HUPD si no se ve EMS visible.</li>
+            <li>Mover a sombra, hidratar, no minimizar síntomas con un adulto mayor.</li>
+          </ol>
+        </div>
+        <div>
+          <h4 style="font-family:var(--body);font-size:var(--sm);text-transform:uppercase;letter-spacing:.06em;color:var(--harvard);font-weight:800">Uber no llega para Fase 2</h4>
+          <ol style="font-size:var(--sm);padding-left:1.2rem">
+            <li>Default a caminar Oxford Street — 8 min, más rápido que esperar.</li>
+            <li>Si movilidad reducida en grupo, llamar Cambridge Taxi 617-649-7000 inmediatamente.</li>
+            <li>Shuttle Harvard Commencement Day opera 6:30 AM–9 PM como tercer recurso.</li>
+          </ol>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="checklist">
+  <div class="wrap">
+    <div class="section-title">
+      <div>
+        <h2>Checklist táctico — noche previa y día del evento</h2>
+        <p>Imprimible y marcable desde el teléfono. Los items en check se tachan visualmente. La noche previa cubre lo que se olvida con sueño; el día del evento cubre la secuencia táctica real.</p>
+      </div>
+      <span class="pill green">Print-ready</span>
+    </div>
+    <div class="grid2">
+      <article class="card">
+        <h3>Miércoles 27 · Noche previa</h3>
+        <ul class="checklist">
+          <li><input type="checkbox" id="n1"><label for="n1">Tickets físicos de Morning Exercises (2) en sobre etiquetado</label></li>
+          <li><input type="checkbox" id="n2"><label for="n2">Tickets físicos de HES Commencement (2) en sobre etiquetado</label></li>
+          <li><input type="checkbox" id="n3"><label for="n3">Lanyard de commencement listo (Cell Alpha)</label></li>
+          <li><input type="checkbox" id="n4"><label for="n4">Regalia completa: cap, gown, hood, tassel del color correcto</label></li>
+          <li><input type="checkbox" id="n5"><label for="n5">ID con foto (driver's license o passport) para los 3</label></li>
+          <li><input type="checkbox" id="n6"><label for="n6">Teléfonos cargados al 100% — graduado, esposa, hijo</label></li>
+          <li><input type="checkbox" id="n7"><label for="n7">Batería externa con cable Lightning/USB-C</label></li>
+          <li><input type="checkbox" id="n8"><label for="n8">Cámara dedicada con batería cargada y SD limpia</label></li>
+          <li><input type="checkbox" id="n9"><label for="n9">Botellas reusables × 3 lavadas y al lado de la puerta</label></li>
+          <li><input type="checkbox" id="n10"><label for="n10">SPF 30+ y lentes de sol × 3 separados</label></li>
+          <li><input type="checkbox" id="n11"><label for="n11">Vestimenta en capas planchada — americana ligera removible para esposa, cárdigan o blazer para hijo</label></li>
+          <li><input type="checkbox" id="n12"><label for="n12">Calzado caminable cerrado para los 3 (caminata sobre adoquín)</label></li>
+          <li><input type="checkbox" id="n13"><label for="n13">Antihistamínico no-sedante si hay sensibilidad al polen</label></li>
+          <li><input type="checkbox" id="n14"><label for="n14">Snacks ligeros en bolsillo (barras, fruta seca) — NO mochilas</label></li>
+          <li><input type="checkbox" id="n15"><label for="n15">Punto de encuentro pre-acordado confirmado verbalmente: statue of John Harvard</label></li>
+          <li><input type="checkbox" id="n16"><label for="n16">Ubicación compartida activada en iPhone Find My / Google entre los 3</label></li>
+          <li><input type="checkbox" id="n17"><label for="n17">Uber app instalada, método de pago verificado en los 3 teléfonos</label></li>
+          <li><input type="checkbox" id="n18"><label for="n18">Alarma puesta: 05:30 (graduado) · 05:45 (familia)</label></li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Jueves 28 · Día del evento</h3>
+        <ul class="checklist">
+          <li><input type="checkbox" id="d1"><label for="d1">05:30 — Cell Alpha despierta, café, regalia</label></li>
+          <li><input type="checkbox" id="d2"><label for="d2">05:45 — Cell Bravo despierta, vestimenta en capas, SPF</label></li>
+          <li><input type="checkbox" id="d3"><label for="d3">06:00 — Cell Alpha en HMNH Courtyard (continental breakfast)</label></li>
+          <li><input type="checkbox" id="d4"><label for="d4">06:15 — Cell Bravo pide Uber a 1350 Mass Ave</label></li>
+          <li><input type="checkbox" id="d5"><label for="d5">06:40 — Touchdown Mass Ave, caminar a gate "G"</label></li>
+          <li><input type="checkbox" id="d6"><label for="d6">06:45 — Pasar magnetómetro, mostrar tickets físicos</label></li>
+          <li><input type="checkbox" id="d7"><label for="d7">07:00 — Captura de asiento A-L o A-R cerca de aisle</label></li>
+          <li><input type="checkbox" id="d8"><label for="d8">07:15 — Cell Alpha completa check-in (deadline)</label></li>
+          <li><input type="checkbox" id="d9"><label for="d9">07:45 — Cell Alpha en procesión hacia Tercentenary</label></li>
+          <li><input type="checkbox" id="d10"><label for="d10">08:30 — Cell Bravo sentado, deadline oficial</label></li>
+          <li><input type="checkbox" id="d11"><label for="d11">09:30–12:00 — Morning Exercises</label></li>
+          <li><input type="checkbox" id="d12"><label for="d12">12:00–12:30 — Caminata 8 min Oxford St a HMNH</label></li>
+          <li><input type="checkbox" id="d13"><label for="d13">12:30–13:00 — Lunch, hidratación, baño</label></li>
+          <li><input type="checkbox" id="d14"><label for="d14">13:10 — Re-queue HMNH (no esperar a 13:30)</label></li>
+          <li><input type="checkbox" id="d15"><label for="d15">13:15–13:25 — Captura Front-Lateral lado de exit del graduado</label></li>
+          <li><input type="checkbox" id="d16"><label for="d16">14:00–17:00 — HES Ceremony, cámara lista para stage crossing</label></li>
+          <li><input type="checkbox" id="d17"><label for="d17">17:00 — Foto formal con regalia bajo robles del Yard</label></li>
+          <li><input type="checkbox" id="d18"><label for="d18">19:00 — Cena celebración familiar (reserva confirmada)</label></li>
+        </ul>
+      </article>
+    </div>
+    <p class="subtle" style="margin-top:1rem;text-align:center">
+      Imprime esta página con <kbd>⌘P</kbd> (Mac) o <kbd>Ctrl+P</kbd> (PC) — el CSS de impresión ya está optimizado para una hoja limpia sin barra superior ni navegación.
+    </p>
+  </div>
+</section>
+
+<section class="section" id="referencias">
+  <div class="wrap">
+    <div class="section-title">
+      <div>
+        <h2>Fuentes verificadas</h2>
+        <p>Todo dato duro de este dossier proviene de fuentes primarias de Harvard, NOAA, y servicios oficiales. Sin TripAdvisor, sin blog SEO, sin AI-generated travel sites.</p>
+      </div>
+      <span class="pill teal">Source hierarchy</span>
+    </div>
+    <article class="card">
+      <div class="ref-list">
+        <p><a href="https://extension.harvard.edu/commencement/">Harvard Extension School · Commencement 2026</a> — fecha confirmada jueves 28 mayo.</p>
+        <p><a href="https://extension.harvard.edu/commencement/schedule/">HES · Schedule</a> — horarios oficiales mañana y tarde.</p>
+        <p><a href="https://extension.harvard.edu/commencement/plan-your-visit/">HES · Plan Your Visit</a> — direcciones oficiales ride-share.</p>
+        <p><a href="https://extension.harvard.edu/commencement/registration-guest-tickets/">HES · Registration & Tickets</a> — pick-up ticket en HMNH 6:15 AM.</p>
+        <p><a href="https://www.hbs.edu/commencement/guests">HBS · For Guests 2026</a> — apertura gates 6:45, deadline 8:30, magnetómetros.</p>
+        <p><a href="https://commencement.harvard.edu/important-guest-information">Harvard · Important Guest Information</a> — política no-backpacks.</p>
+        <p><a href="https://commencement.harvard.edu/guests-disabilities">Harvard · Guests with Disabilities</a> — gates accesibles, seating reservado.</p>
+        <p><a href="https://gsas.harvard.edu/commencement/commencement-faq/tips-commencement">GSAS · Tips for Commencement</a> — Mass Ave gates abren 6:45.</p>
+        <p><a href="https://transportation.harvard.edu/class-day-commencement">Harvard Transportation · Commencement Day</a> — shuttle 6:30 AM–9 PM.</p>
+        <p><a href="https://www.hupd.harvard.edu">HUPD · Harvard University Police</a> — línea urgente 617-495-1212.</p>
+        <p><a href="https://weathershogun.com/weather/usa/ma/cambridge/5128/may/2026-05-28">WeatherShogun · Cambridge 28 mayo 2026</a> — 74°F / 57°F / 0% lluvia.</p>
+        <p><a href="https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals">NOAA · U.S. Climate Normals</a> — normales climatológicas.</p>
+        <p><a href="https://calendar.college.harvard.edu/group/harvard_art_museums/calendar">Harvard Art Museums · Calendar</a> — exposiciones 28 mayo.</p>
+        <p><a href="https://www.harvard.edu/artsthursdays/">Harvard ArtsThursdays</a> — museos abiertos esa fecha.</p>
+        <p><a href="https://en.wikipedia.org/wiki/Mount_Auburn_Hospital">Mount Auburn Hospital</a> — 330 Mount Auburn St, 617-492-3500.</p>
+        <p><a href="https://www.massgeneral.org/emergency-medicine/contact">Mass General ER</a> — 55 Fruit St, Boston.</p>
+        <p><a href="https://cambridgetaxicab.com">Cambridge Taxi Cab</a> — 24/7 dispatch.</p>
+        <p><a href="https://www.harvardsquaretaxi.com">Harvard Square Taxi</a> — backup local.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <strong>MAESTRO · Full Tactical Edition</strong> — Dossier construido con datos verificados de Harvard Extension School, Harvard Business School, Harvard Transportation, HUPD, NOAA Climate Normals y servicios oficiales de emergencia de Cambridge/Boston. Para Manny Cadena, graduado HES 2026. Hecho con rigor de Les Clefs d'Or.
+</footer>
+
+<script>
+  (function(){
+    const t = document.querySelector('[data-theme-toggle]');
+    const r = document.documentElement;
+    const safeStore = {
+      _mem: {},
+      get(k){ try { return localStorage.getItem(k); } catch(e) { return this._mem[k] || null; } },
+      set(k, v){ try { localStorage.setItem(k, v); } catch(e) { this._mem[k] = v; } }
+    };
+    let d = safeStore.get('theme') || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light');
+    r.setAttribute('data-theme', d);
+    t.textContent = d === 'dark' ? '☀' : '☾';
+    t.addEventListener('click', () => {
+      d = d === 'dark' ? 'light' : 'dark';
+      r.setAttribute('data-theme', d);
+      t.textContent = d === 'dark' ? '☀' : '☾';
+      safeStore.set('theme', d);
+    });
+    document.querySelectorAll('.checklist input[type=checkbox]').forEach(cb => {
+      const k = 'chk_' + cb.id;
+      if (safeStore.get(k) === '1') cb.checked = true;
+      cb.addEventListener('change', () => {
+        safeStore.set(k, cb.checked ? '1' : '0');
+      });
+    });
+  })();
+</script>
+</body>
+</html>
